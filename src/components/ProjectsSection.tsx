@@ -64,6 +64,15 @@ const projects: Project[] = [
     liveUrl: "https://lnkd.in/g9ukgpJN",
     tags: ["HTML5", "CSS3", "Bootstrap", "JavaScript"],
   },
+   {
+  title: "Movies App",
+  description:
+    "A full-featured React application to view, add, edit, and delete movies. Includes API movies and user-added movies saved in localStorage. Supports search, genre filtering, rating display, and pagination.",
+  image: "/movies.png", 
+  codeUrl: "https://github.com/asmaghlab/Movies-app.git",
+  liveUrl: "https://movies-app-kappa-two.vercel.app",
+  tags: ["React", "Bootstrap", "JavaScript", "localStorage", "API"],
+}
 ];
 
 const ProjectsSection = () => {
